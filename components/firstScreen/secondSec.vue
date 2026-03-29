@@ -1,0 +1,72 @@
+<template>
+  <section class="what" aria-labelledby="what-title">
+    <h2 id="what-title" class="what__title">Что это такое?</h2>
+
+    <p class="what__descr">
+      Хакатон — это креативное мероприятие, в ходе которого участники объединяются в команды, чтобы
+      за ограниченное время разработать инновационные идеи и решения, превращая свои мысли в
+      реальные проекты, а также весело провести время в дружеской атмосфере сотрудничества и
+      творчества.
+      <br /><br />
+      Цель нашего мероприятия — создать креативную атмосферу для раскрытия талантов сотрудников, где
+      увлекательное тестирование продуктов «WinbetX» и командная работа помогут укрепить
+      корпоративный дух, пробудить живой интерес к компании и выявить самых вдохновленных коллег для
+      дальнейшего развития наших сервисов.
+    </p>
+
+    <a
+      href="https://docs.google.com/forms/d/e/1FAIpQLScJ3LiEXgmgTAdiq1UZKsTd10O-OpZyuOd4HnNfWjmCZC719Q/viewform"
+      target="_blank"
+      rel="noopener noreferrer"
+      class="what__btn-link"
+    >
+      <my-button class="what__btn">принять участие</my-button>
+    </a>
+
+    <img src="/el_2.webp" class="what__decor" alt="" role="presentation" />
+  </section>
+</template>
+
+<style lang="scss" scoped>
+.what {
+  position: relative;
+  width: 45%;
+  margin-top: 3rem;
+  text-align: justify;
+
+  &__descr {
+    font-size: var(--descr-txt-fs-big);
+    color: #ffff;
+  }
+
+  &__decor {
+    display: block;
+    width: 60%;
+    position: absolute;
+    bottom: -25%;
+    left: 50%;
+    z-index: -5;
+  }
+
+  &__btn {
+    margin-top: 2.5rem;
+  }
+}
+
+@media (max-width: 992px) {
+  .what__descr {
+    font-size: var(--descr-txt-fs-mid);
+  }
+}
+
+@media (max-width: 768px) {
+  .what {
+    width: 95%;
+    margin-top: 0;
+  }
+
+  .what__decor {
+    bottom: -5%;
+  }
+}
+</style>
